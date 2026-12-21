@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090d12">
+<title>CODEMIND — Your Programming Universe</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+<aside class="sidebar" id="sidebar">
+  <a class="logo" href="#home"><span class="logo-icon">C<span>.</span></span><span>CODEMIND<small>LEARN / BUILD / GROW</small></span></a>
+  <div class="nav-label">WORKSPACE</div>
+  <nav>
+    <a class="nav-link active" href="#home"><span>◫</span> Overview</a>
+    <a class="nav-link" href="#learn"><span>⌘</span> Learn</a>
+    <a class="nav-link" href="#playground"><span>⌨</span> Playground</a>
+    <a class="nav-link" href="#practice"><span>◈</span> Practice Arena</a>
+    <a class="nav-link" href="#visualizer"><span>⌁</span> DSA Visualizer</a>
+  </nav>
+  <div class="sidebar-note"><div class="note-icon">✦</div><b>Small steps.<br>Big breakthroughs.</b><p>Build your coding habit one concept at a time.</p></div>
+  <div class="side-user"><div class="user-avatar">D</div><div><b>Developer Mode</b><small>FIRST YEAR · CSE CORE</small></div><span class="online"></span></div>
+</aside>
+<main class="main">
+<header class="topbar"><button class="menu-btn" id="menuBtn">☰</button><div class="crumb">WORKSPACE <span>/</span> <b id="crumbTitle">OVERVIEW</b></div><div class="top-right"><span class="streak">✦ <b id="streakCount">01</b> DAY STREAK</span><button class="theme-dot" id="themeBtn" title="Toggle accent">◐</button></div></header>
+<div class="page" id="home">
+  <section class="welcome"><div><div class="eyebrow"><i></i> YOUR PERSONAL DEVELOPER SPACE</div><h1>Think in logic.<br><em>Build the future.</em></h1><p class="welcome-copy">A focused space to learn programming fundamentals, practice your logic, and turn concepts into working projects.</p><div class="welcome-actions"><a class="btn-primary" href="#learn">Explore learning path <span>↗</span></a><a class="btn-quiet" href="#playground">Open playground</a></div></div><div class="hero-art"><div class="hero-ring ring-one"></div><div class="hero-ring ring-two"></div><div class="hero-code"><span class="code-dim">01</span> <span class="code-purple">function</span> <span class="code-green">learn</span>() {<br><span class="code-dim">02</span> &nbsp; <span class="code-purple">return</span> <span class="code-yellow">"keep building"</span>;<br><span class="code-dim">03</span> }</div><div class="floating-chip chip-top">{" } "}</div><div class="floating-chip chip-bottom">01001<span>●</span></div></div></section>
+  <section class="stats">
+    <article class="stat-card"><div class="stat-top">LEARNING PROGRESS <span>↗</span></div><strong id="progressValue">24<span>%</span></strong><div class="progress-track"><i id="progressBar" style="width:24%"></i></div><small>Keep going — you're building momentum.</small></article>
+    <article class="stat-card"><div class="stat-top">PRACTICE COMPLETED <span>⌘</span></div><strong id="completedValue">08</strong><div class="stat-bottom"><span class="mini-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><small>Exercises solved</small></div></article>
+    <article class="stat-card"><div class="stat-top">QUIZ ACCURACY <span>◈</span></div><strong id="accuracyValue">80<span>%</span></strong><div class="stat-bottom"><span class="accuracy-dot"></span><small>Based on demo quiz attempts</small></div></article>
+  </section>
+  <section class="section" id="learn"><div class="section-head"><div><div class="eyebrow">01 / LEARNING PATH</div><h2>Build your foundations.</h2><p>Core concepts, arranged in a beginner-friendly sequence.</p></div><a class="section-link" href="#learn">VIEW ALL MODULES ↗</a></div>
+    <div class="course-grid">
+      <article class="course-card featured"><div class="course-top"><span class="course-icon c-icon">C</span><span class="level">BEGINNER</span></div><div class="course-meta">PROGRAMMING FUNDAMENTALS</div><h3>C Programming</h3><p>Start with syntax, variables, conditions, loops, arrays and functions.</p><div class="course-progress"><div><span>YOUR PROGRESS</span><b id="cProgressText">2 / 8 lessons</b></div><i><b id="cProgressBar" style="width:25%"></b></i></div><button class="course-btn" data-course="c">Continue learning <span>↗</span></button></article>
+      <article class="course-card"><div class="course-top"><span class="course-icon html-icon">〈/〉</span><span class="level">BEGINNER</span></div><div class="course-meta">WEB DEVELOPMENT</div><h3>HTML & CSS</h3><p>Understand page structure, semantic elements, layouts and styling.</p><div class="course-progress"><div><span>LEARNING TRACK</span><b>6 lessons</b></div><i><b style="width:15%"></b></i></div><button class="course-btn" data-course="web">Explore module <span>↗</span></button></article>
+      <article class="course-card"><div class="course-top"><span class="course-icon js-icon">JS</span><span class="level">BEGINNER</span></div><div class="course-meta">PROGRAMMING LOGIC</div><h3>JavaScript Basics</h3><p>Learn variables, functions, arrays, events and DOM interaction.</p><div class="course-progress"><div><span>LEARNING TRACK</span><b>7 lessons</b></div><i><b style="width:8%"></b></i></div><button class="course-btn" data-course="js">Explore module <span>↗</span></button></article>
+    </div>
+  </section>
+  <section class="section" id="playground"><div class="section-head"><div><div class="eyebrow">02 / EXPERIMENT STUDIO</div><h2>Make ideas executable.</h2><p>Try HTML, CSS and JavaScript directly in your browser.</p></div><span class="live-label"><i></i> LOCAL PREVIEW</span></div>
+    <div class="playground panel"><div class="editor-side"><div class="editor-toolbar"><label class="language-picker">LANGUAGE <select id="languageSelect" aria-label="Select programming language"><option value="html">HTML</option><option value="css">CSS</option><option value="js">JavaScript</option><option value="c">C</option><option value="cpp">C++</option><option value="python">Python</option></select></label><div class="tabs" id="webTabs"><button class="tab active" data-tab="html">index.html</button><button class="tab" data-tab="css">style.css</button><button class="tab" data-tab="js">script.js</button></div><button class="run-btn" id="runCode">▶ RUN</button></div><div class="editor-wrap"><div class="line-numbers" id="lineNumbers" aria-hidden="true">1</div><textarea id="codeEditor" spellcheck="false" autocomplete="off" autocapitalize="off" aria-label="Code editor"></textarea></div><div class="editor-foot"><span id="editorState">● READY</span><span id="editorLanguage">HTML / CSS / JS</span></div></div><section class="preview-side output-workspace" aria-label="Program output workspace"><div class="preview-head"><div class="output-heading"><span class="output-dot"></span><span id="outputTitle">LIVE BROWSER PREVIEW</span><small id="outputHint">YOUR RESULT APPEARS HERE</small></div><div class="output-actions"><button class="clear-output" id="copyOutput" type="button">COPY</button><button class="clear-output" id="clearOutput" type="button">CLEAR</button></div></div><div class="output-viewport"><iframe id="previewFrame" title="Code preview" sandbox="allow-scripts"></iframe><pre id="consoleOutput" class="console-output" hidden>Choose a language and press RUN.</pre></div><div class="preview-foot" id="previewStatus">Ready · Run your code to see the output here.</div></section></div>
+  </section>
+  <section class="section" id="practice"><div class="section-head"><div><div class="eyebrow">03 / PRACTICE ARENA</div><h2>Test your thinking.</h2><p>Short challenges to strengthen your programming fundamentals.</p></div><span class="tiny-pill">5 QUESTIONS</span></div>
+    <div class="quiz-panel panel"><div class="quiz-progress"><div><span id="questionCounter">QUESTION 01 / 05</span><b id="quizScore">SCORE 0</b></div><i><b id="quizBar" style="width:20%"></b></i></div><div id="quizContent"><div class="question-tag">C PROGRAMMING · BASICS</div><h3 id="questionText">Which symbol is used to end most statements in C?</h3><div class="answers" id="answerList"></div></div><div class="quiz-bottom"><span id="quizFeedback">Choose the best answer to continue.</span><button class="next-btn" id="nextQuestion" disabled>Next question ↗</button></div></div>
+  </section>
+  <section class="section" id="visualizer"><div class="section-head"><div><div class="eyebrow">04 / ALGORITHM LAB</div><h2>See how algorithms think.</h2><p>Explore a simple bubble sort step by step.</p></div><span class="tiny-pill">DSA FUNDAMENTALS</span></div>
+    <div class="visual-panel panel"><div class="visual-info"><div class="question-tag">SORTING ALGORITHM / 001</div><h3>Bubble sort visualizer</h3><p>Bubble sort compares neighbouring values and swaps them when they are in the wrong order. Press next to see each operation.</p><div class="complexity"><div><small>TIME COMPLEXITY</small><b>O(n²)</b></div><div><small>SPACE COMPLEXITY</small><b>O(1)</b></div></div><div class="visual-controls"><button class="btn-primary small" id="nextStep">Next step ↗</button><button class="reset-btn" id="resetSort">Reset</button></div><div class="step-caption" id="stepCaption">Step 0 — Ready to compare the first pair.</div></div><div class="bars-area"><div class="bars" id="bars"></div><div class="bar-labels"><span>UNSORTED INPUT</span><span id="sortStep">STEP 00</span></div></div></div>
+  </section>
+  <footer class="site-footer">
+  <div class="footer-brand"><span class="footer-mark">C.</span><div><b>CODEMIND</b><small>YOUR PROGRAMMING UNIVERSE</small></div></div>
+  <div class="footer-credit"><span>CREATED WITH CODE & CURIOSITY</span><strong>HARDIK VIJAY</strong><small>DESIGNED & DEVELOPED BY · B.TECH CSE CORE</small></div>
+  <div class="footer-right"><span>© 2026 CODEMIND</span><a href="#home">BACK TO TOP ↑</a></div>
+</footer>
+</div>
+</main>
+<div class="modal-bg" id="courseModal"><div class="modal"><button class="modal-x" id="modalClose">×</button><div class="eyebrow">CODEMIND / MODULE GUIDE</div><h2 id="modalTitle">C Programming</h2><p id="modalDescription"></p><div class="lesson-list" id="lessonList"></div><button class="btn-primary" id="markLesson">Mark next lesson complete <span>↗</span></button></div></div>
+<div class="toast" id="toast"></div>
+<script src="script.js"></script>
+</body></html>
